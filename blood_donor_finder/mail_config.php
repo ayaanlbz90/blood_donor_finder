@@ -14,13 +14,13 @@ $mail_port = 465;
 $mail_secure = "ssl";          // "ssl" for port 465, "tls" for port 587, "none" for no encryption
 
 // >>> CHANGE THIS: your Gmail address
-$mail_username = "ayaanlbz90@gmail.com";
+$mail_username = "Example123@gmail.com";
 
 // >>> CHANGE THIS: your Gmail APP PASSWORD (not your normal Gmail password)
-$mail_password = "ksotmhpnzdmgpldd";
+$mail_password = "examplePassword";
 
 // >>> CHANGE THIS: the address emails come from (use the same Gmail address)
-$mail_from_email = "ayaanlbz90@gmail.com";
+$mail_from_email = "Example123@gmail.com";
 
 // >>> CHANGE THIS if you like: the sender name people see
 $mail_from_name = "Blood Donor Finder";
